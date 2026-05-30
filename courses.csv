@@ -1,0 +1,6 @@
+id,title,description,target_roles,level
+1,Введение в React,Изучение компонентного подхода хуков и структуры корпоративного фронтенда.,Frontend Developer; Fullstack Developer,Junior
+2,Основы Docker и CI/CD,Учимся упаковывать приложения в контейнеры и настраивать пайплайны.,DevOps; Backend Developer; Fullstack Developer,Middle
+3,Продвинутый SQL,Оконные функции оптимизация запросов и индексы.,Data Engineer; Backend Developer; Data Analyst,Middle
+4,Адаптация в компании,Базовый курс: как оформить отпуск где найти HR и как настроить VPN.,All,Junior
+5,Управление проектами в Jira,Как вести задачи писать User Story и работать по Scrum.,Project Manager; Product Manager; Team Lead,Middle
